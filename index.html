@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <img class="cabecalho__logo" src="logo.png" alt="Logotipo Lobo Creative" loading="lazy">
+        <h1 class="cabecalho__titulo">Agência Criativa Web</h1>
+        <nav class="cabecalho__nav">
+            <ul class="cabecalho__lista">
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#home">Home</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#sobre">Sobre Nós</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#servicos">Serviços</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#depoimentos">Depoimentos</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <section id="home" class="secao secao--home">
+            <h2 class="secao__titulo">Home</h2>
+            <p class="secao__texto">Bem-vindo à nossa agência: oferecemos soluções criativas e estratégicas que destacam seu negócio no mercado.</p>
+            <p class="secao__link-container"><a class="link-destaque" href="#sobre">Saiba mais sobre nós</a></p>
+        </section>
+
+        <section id="sobre" class="secao secao--sobre">
+            <h2 class="secao__titulo">Sobre Nós</h2>
+            <p class="secao__texto">Somos uma agência que une criatividade, dedicação e valores sólidos para construir marcas fortes e modernas.</p>
+            <p class="secao__link-container"><a class="link-destaque" href="#servicos">Conheça nossos serviços</a></p>
+        </section>
+
+        <section id="servicos" class="secao servicos">
+            <h2 class="secao__titulo">Serviços</h2>
+            <div class="servicos__grid">
+                <article class="servicos__card">
+                    <h3 class="servicos__card-titulo">Design Gráfico</h3>
+                    <p class="servicos__card-texto">Criação de identidade visual, peças publicitárias e materiais digitais.</p>
+                </article>
+                <article class="servicos__card">
+                    <h3 class="servicos__card-titulo">Desenvolvimento Web</h3>
+                    <p class="servicos__card-texto">Sites responsivos, landing pages e lojas online com foco em conversão.</p>
+                </article>
+                <article class="servicos__card">
+                    <h3 class="servicos__card-titulo">Branding</h3>
+                    <p class="servicos__card-texto">Definição de propósito, posicionamento e voz da marca no mercado.</p>
+                </article>
+                <article class="servicos__card">
+                    <h3 class="servicos__card-titulo">Marketing Digital</h3>
+                    <p class="servicos__card-texto">Campanhas nas redes sociais, anúncios e conteúdo estratégico para engajamento.</p>
+                </article>
+            </div>
+            <p class="secao__link-container"><a class="link-destaque" href="#depoimentos">Veja o que clientes dizem</a></p>
+        </section>
+
+        <section id="depoimentos" class="secao depoimentos">
+            <h2 class="secao__titulo">Depoimentos</h2>
+            <article class="depoimentos__item">
+                <p class="depoimentos__texto">"O trabalho da agência transformou nossa presença digital. Recomendamos muito!"</p>
+                <p class="depoimentos__autor"><strong>- Maria Souza, CEO da TechFocus</strong></p>
+            </article>
+        </section>
+
+        <section id="contato" class="secao contato">
+            <h2 class="secao__titulo">Contato</h2>
+            <p class="contato__info">Endereço: Rua Exemplo, 123 · Telefone: (11) 99999-9999 · E-mail: contato@agencia.com</p>
+            <p class="secao__link-container"><a class="link-voltar" href="#home">Voltar ao topo</a></p>
+            <form class="formulario">
+                <label class="formulario__label" for="nome">Nome:</label>
+                <input class="formulario__input" type="text" id="nome" name="nome" required>
+
+                <label class="formulario__label" for="email">E-mail:</label>
+                <input class="formulario__input" type="email" id="email" name="email" required>
+
+                <label class="formulario__label" for="mensagem">Mensagem:</label>
+                <textarea class="formulario__textarea" id="mensagem" name="mensagem" rows="4" required></textarea>
+
+                <button class="formulario__botao" type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p class="rodape__texto">© 2026 Agência Criativa Web</p>
+    </footer>
+</body>
+</html>

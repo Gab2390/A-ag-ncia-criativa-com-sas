@@ -1,0 +1,211 @@
+/* 1. CONFIGURAÇÕES E VARIÁVEIS */
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eef2ff;
+  --text: #17233d;
+  --muted: #57637a;
+  --primary: #5a72ff;
+  --primary-hover: #485ee0;
+  --secondary: #ff8a5a;
+  --secondary-hover: #e06b48;
+  --tertiary: #22c55e;
+  --tertiary-hover: #16a34a;
+  --border: #d7e1ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 2. BASE */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* 3. LAYOUT - CABEÇALHO */
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 4vw;
+  background-color: var(--surface);
+  border-bottom: 0.0625rem solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.cabecalho__titulo {
+  margin: 0;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.cabecalho__logo {
+  width: clamp(6rem, 12vw, 10rem);
+  max-width: 10rem;
+  width: auto;
+  height: auto;
+  display: block;
+}
+
+.cabecalho__lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: flex-end;
+}
+
+.cabecalho__link {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.cabecalho__link:hover {
+  color: var(--primary);
+}
+
+/* 4. LAYOUT - CONTEÚDO PRINCIPAL */
+.conteudo-principal {
+  max-width: min(64rem, 92vw);
+  margin: 2rem auto;
+  padding-bottom: 4rem;
+}
+
+/* 5. COMPONENTE - SEÇÃO */
+.secao {
+  background-color: var(--surface);
+  border: 0.0625rem solid var(--border);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(23, 35, 61, 0.04);
+}
+
+.secao__titulo {
+  margin-top: 0;
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
+  color: var(--primary);
+}
+
+.secao__texto {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+/* 6. COMPONENTE - SERVIÇOS */
+.servicos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+.servicos__card {
+  background-color: var(--surface-soft);
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.servicos__card:hover {
+  transform: translateY(-4px);
+}
+
+.servicos__card-titulo {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+/* 7. COMPONENTE - FORMULÁRIO */
+.formulario {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 500px;
+}
+
+.formulario__label {
+  font-weight: 600;
+  margin-bottom: -0.75rem;
+}
+
+.formulario__input, 
+.formulario__textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.5rem;
+  font: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.formulario__input:focus, 
+.formulario__textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.formulario__botao {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: fit-content;
+}
+
+.formulario__botao:hover {
+  background-color: var(--primary-hover);
+}
+
+/* 8. LINKS E RODAPÉ */
+.link-destaque {
+  color: var(--secondary);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.link-destaque:hover {
+  border-color: var(--secondary-hover);
+}
+
+.rodape {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+/* 9. RESPONSIVIDADE */
+@media (max-width: 48rem) {
+  .cabecalho { flex-direction: column; text-align: center; }
+  .cabecalho__lista { justify-content: center; }
+  .secao { padding: 1.5rem; }
+  .formulario__botao { width: 100%; }
+}

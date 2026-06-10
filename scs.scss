@@ -1,0 +1,68 @@
+/* scs.scss
+   Arquivo Sass/SCSS correto para o projeto.
+   Aqui definimos as variáveis de cor primária e secundária
+   em ordem e com nomes claros para uso no CSS. */
+
+// Importamos módulos integrados do Sass com @use
+@use "sass:math";
+
+// Você também poderia usar @use para importar outros arquivos, ex:
+// @use "reset.css"; 
+
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eef2ff;
+  --text: #17233d;
+  --muted: #57637a;
+  --primary: #5a72ff;
+  --primary-hover: #485ee0;
+  --secondary: #ff8a5a;
+  --secondary-hover: #e06b48;
+  --tertiary: #22c55e;
+  --tertiary-hover: #16a34a;
+  --border: #d7e1ff;
+}
+
+// Variável base para cálculos proporcionais
+$base-spacing: 1rem;
+
+// 1. Mixin de Espaçamento Reutilizável
+// Facilita a aplicação de padding e margin de forma consistente
+@mixin standard-spacing($padding: $base-spacing, $margin: 0) {
+  padding: $padding;
+  margin: $margin;
+  // math.div é a forma moderna e segura de realizar divisões no Sass
+  margin-bottom: math.div($padding, 2);
+}
+
+// 2. Mixin de Botão Básico
+// Define a estrutura e comportamento de hover usando suas variáveis
+@mixin btn-base($bg: var(--primary), $hover: var(--primary-hover)) {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  background-color: $bg;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+
+  &:hover {
+    background-color: $hover;
+  }
+}
+
+// Estilização da Navegação no Topo
+.navbar-main {
+  @include standard-spacing(1.5rem); // O margin-bottom será calc(1.5rem / 2)
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
